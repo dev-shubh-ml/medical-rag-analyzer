@@ -1,0 +1,121 @@
+---
+
+**HARMONY DIAGNOSTICS & RESEARCH CENTRE**
+*ISO 9001:2015 Certified*
+102, Health Avenue, Sector 18, Gurugram, Haryana - 122008
+Phone: +91-124-78901234 | Email: info@harmonydiagnostics.in | Web: www.harmonydiagnostics.in
+---
+
+**MEDICAL LAB REPORT**
+
+**PATIENT INFORMATION**
+---------------------------------------------------------------------------------------------------
+*   **Patient Name:** Rahul Sharma
+*   **Age:** 45 Years
+*   **Gender:** Male
+*   **Patient ID:** HDC-2024-0012345
+*   **Referring Doctor:** Dr. Anjali Mehta, MD (General Medicine)
+*   **Sample Type:** Venous Blood
+*   **Date of Collection:** 14/05/2024, 08:30 AM
+*   **Date of Reporting:** 15/05/2024, 02:15 PM
+---------------------------------------------------------------------------------------------------
+
+**COMPLETE BLOOD COUNT (CBC)**
+---------------------------------------------------------------------------------------------------
+| Parameter               | Result            | Unit        | Reference Range                      |
+| :---------------------- | :---------------- | :---------- | :----------------------------------- |
+| White Blood Cell (WBC)  | **12.5**          | x 10^9/L    | 4.0 - 11.0                           |
+| Red Blood Cell (RBC)    | 4.8               | x 10^12/L   | 4.5 - 5.5                            |
+| Hemoglobin (Hb)         | **12.8**          | g/dL        | 13.5 - 17.5                          |
+| Hematocrit (Hct)        | 39.0              | %           | 40.0 - 50.0                          |
+| Mean Corpuscular Volume (MCV) | 81.3        | fL          | 80.0 - 100.0                         |
+| Mean Corpuscular Hemoglobin (MCH) | 26.7      | pg          | 27.0 - 33.0                          |
+| Mean Corpuscular Hemoglobin Conc. (MCHC) | 32.8      | g/dL        | 32.0 - 36.0                          |
+| Red Cell Distribution Width (RDW) | 13.5    | %           | 11.5 - 14.5                          |
+| Platelet Count          | **410**           | x 10^9/L    | 150 - 400                            |
+| **Differential Count:** |                   |             |                                      |
+| Neutrophils             | **75**            | %           | 40 - 70                              |
+| Lymphocytes             | **18**            | %           | 20 - 45                              |
+| Monocytes               | 5                 | %           | 2 - 10                               |
+| Eosinophils             | 2                 | %           | 1 - 6                                |
+| Basophils               | 0                 | %           | 0 - 1                                |
+---------------------------------------------------------------------------------------------------
+
+**LIVER FUNCTION TESTS (LFT)**
+---------------------------------------------------------------------------------------------------
+| Parameter               | Result            | Unit        | Reference Range                      |
+| :---------------------- | :---------------- | :---------- | :----------------------------------- |
+| Total Bilirubin         | **1.5**           | mg/dL       | 0.2 - 1.2                            |
+| Direct Bilirubin        | **0.5**           | mg/dL       | 0.0 - 0.3                            |
+| Indirect Bilirubin      | 1.0               | mg/dL       | 0.2 - 0.9                            |
+| SGOT (AST)              | **68**            | U/L         | 10 - 40                              |
+| SGPT (ALT)              | **92**            | U/L         | 10 - 45                              |
+| Alkaline Phosphatase (ALP) | **145**          | U/L         | 40 - 129                             |
+| Total Protein           | 7.1               | g/dL        | 6.0 - 8.3                            |
+| Albumin                 | 4.2               | g/dL        | 3.5 - 5.0                            |
+| Globulin                | 2.9               | g/dL        | 2.3 - 3.5                            |
+| A/G Ratio               | 1.4               |             | 1.0 - 2.0                            |
+---------------------------------------------------------------------------------------------------
+
+**KIDNEY FUNCTION TESTS (KFT)**
+---------------------------------------------------------------------------------------------------
+| Parameter               | Result            | Unit        | Reference Range                      |
+| :---------------------- | :---------------- | :---------- | :----------------------------------- |
+| Urea                    | **48**            | mg/dL       | 15 - 45                              |
+| Creatinine              | **1.4**           | mg/dL       | 0.6 - 1.2                            |
+| Uric Acid               | 6.2               | mg/dL       | 3.5 - 7.0                            |
+| Sodium (Na+)            | **133**           | mmol/L      | 135 - 145                            |
+| Potassium (K+)          | 4.1               | mmol/L      | 3.5 - 5.0                            |
+| Chloride (Cl-)          | 100               | mmol/L      | 98 - 107                             |
+| Bicarbonate (HCO3-)     | 24                | mmol/L      | 22 - 29                              |
+---------------------------------------------------------------------------------------------------
+
+**LIPID PROFILE**
+---------------------------------------------------------------------------------------------------
+| Parameter               | Result            | Unit        | Reference Range                      |
+| :---------------------- | :---------------- | :---------- | :----------------------------------- |
+| Total Cholesterol       | **235**           | mg/dL       | < 200 (Desirable)                    |
+| Triglycerides           | **130**           | mg/dL       | < 150 (Desirable)                    |
+| HDL Cholesterol         | **38**            | mg/dL       | > 40 (Desirable)                     |
+| LDL Cholesterol         | **157**           | mg/dL       | < 100 (Optimal)                      |
+| VLDL Cholesterol        | **39.6**          | mg/dL       | 5 - 30                               |
+| TC/HDL Ratio            | **6.18**          |             | < 4.5 (Optimal)                      |
+---------------------------------------------------------------------------------------------------
+
+**DOCTOR'S NOTES & RECOMMENDATIONS**
+---------------------------------------------------------------------------------------------------
+This report indicates several abnormal findings that warrant clinical correlation and further evaluation.
+
+**Key Observations:**
+*   **Complete Blood Count:** Elevated WBC count with neutrophilia and relative lymphopenia, suggesting an active inflammatory or infectious process. Mild anemia (low Hemoglobin) and mild thrombocytosis (elevated Platelets) are also noted.
+*   **Liver Function Tests:** Significant elevations in SGOT (AST), SGPT (ALT), and Alkaline Phosphatase (ALP) indicate hepatocellular injury and possibly cholestasis. Mildly elevated Total and Direct Bilirubin further support this.
+*   **Kidney Function Tests:** Mildly elevated Urea and Creatinine suggest some degree of renal impairment or dehydration. Mild hyponatremia (low Sodium) is also present.
+*   **Lipid Profile:** Demonstrates significant dyslipidemia with elevated Total Cholesterol, Triglycerides, LDL Cholesterol, and VLDL Cholesterol, along with low HDL Cholesterol. This pattern indicates an increased risk for cardiovascular disease.
+
+**Recommendations:**
+1.  **Immediate Consultation:** Rahul Sharma is advised to discuss these results promptly with his referring physician, Dr. Anjali Mehta, for a comprehensive clinical assessment.
+2.  **Further Investigations:** Dr. Mehta may recommend additional tests such as:
+    *   **Infection/Inflammation Markers:** CRP, ESR to further evaluate the inflammatory process.
+    *   **Liver Assessment:** Viral markers (HBsAg, Anti-HCV), autoimmune panel, abdominal ultrasound, or other imaging studies to investigate the cause of liver enzyme elevations.
+    *   **Kidney Assessment:** Urine routine and microscopy, urine albumin-creatinine ratio, renal ultrasound, or GFR estimation to further assess kidney function.
+    *   **Metabolic & Endocrine:** HbA1c, Thyroid Function Tests, Vitamin D levels.
+    *   **Cardiac Risk Assessment:** ECG, Echocardiography, or other cardiac evaluations given the significant dyslipidemia.
+3.  **Lifestyle Modifications:** Given the lipid profile, lifestyle changes are strongly recommended, including a heart-healthy diet (low in saturated/trans fats, high in fiber), regular physical activity, weight management, and cessation of smoking/alcohol (if applicable).
+4.  **Medication Review:** The referring doctor will assess if any current medications could be contributing to the observed abnormalities.
+
+**Disclaimer:** This report is based on laboratory analysis of the provided sample and should be interpreted in conjunction with the patient's clinical history, symptoms, and other diagnostic findings by a qualified medical practitioner. This report is not a diagnosis.
+---------------------------------------------------------------------------------------------------
+
+**Tested By:**
+*Ms. Priya Singh, M.Sc (Medical Biochemistry)*
+(Lab Technologist)
+
+**Authorized By:**
+*Dr. Sameer Khan, MD (Pathology)*
+(Lab Director)
+
+**(Digital Signature)**
+
+---
+*End of Report*
+---
